@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1076467047956",
+    "project_id": "soil-health-app-ad32e",
+    "storage_bucket": "soil-health-app-ad32e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1076467047956:android:f2b7474767ca9b75b81101",
+        "android_client_info": {
+          "package_name": "com.example.soil_health_app_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBC8ZSOm106GxCT8tMGnUsyt-uV2hfYmmE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
